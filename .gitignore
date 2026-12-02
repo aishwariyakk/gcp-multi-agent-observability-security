@@ -1,0 +1,104 @@
+# =============================================================================
+# Secrets & Environment Variables
+# =============================================================================
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+service-account*.json
+credentials*.json
+
+# =============================================================================
+# Locally Generated Agent Cards & Deployment Metadata
+# =============================================================================
+salesforce_card.json
+*_card.json
+agent-card.json
+agent_card.json
+deployment_metadata.json
+toolspec.json
+
+# =============================================================================
+# Python & Packaging
+# =============================================================================
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+.venv/
+venv/
+ENV/
+env/
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.coverage
+htmlcov/
+
+# =============================================================================
+# Terraform & Cloud Tooling
+# =============================================================================
+**/.terraform/*
+*.tfstate
+*.tfstate.*
+crash.log
+crash.*.log
+*.tfvars.local
+override.tf
+override.tf.json
+*_override.tf
+*_override.tf.json
+.terraformrc
+terraform.rc
+
+# =============================================================================
+# OS, Editor & Cloud Shell Home-Directory Artifacts
+# =============================================================================
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# Cloud Shell / Workspace system directories & lab staging scripts
+.agents/
+.bash_history
+.bashrc
+.bashrc.*
+.cache/
+.codeoss/
+.config/
+.docker/
+.gemini/
+.local/
+.npm/
+.profile
+.sudo_as_admin_successful
+README-cloudshell.txt
+apex_labs/
+
+# =============================================================================
+# Explicitly Tracked Documentation Assets
+# =============================================================================
+!docs/
+!docs/images/
+!docs/images/**
